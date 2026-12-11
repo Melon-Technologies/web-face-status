@@ -1,0 +1,8 @@
+version: 2
+# Monthly, grouped per ecosystem. Alerts stay on; per-vulnerability
+# security-update PRs are off in the repo settings.
+updates:
+  - package-ecosystem: "npm"
+    directories: ["/"]
+    schedule: { interval: "monthly" }
+    groups: { all: { patterns: ["*"] } }
